@@ -1,0 +1,23 @@
+// load the base configuration
+//exec default.cfg
+r_decal_cullsize 1
+
+// tf2gr hack
+sv_quota_stringcmdspersecond 200
+
+// Setup custom controller
+exec joystick.cfg
+
+// run a user script file if present
+exec autoexec.cfg
+
+//
+// stuff command line statements
+//
+stuffcmds
+
+// display the startup level
+// UNCOMMENT THIS TO ENABLE BACKGROUND MAPS
+//startupmenu
+
+sv_unlockedchapters 99
